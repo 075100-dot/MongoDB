@@ -1,0 +1,256 @@
+[
+  {
+    "title": "Find high-quantity sold orders",
+    "pipeline": [
+      {
+        "$match": {
+          "status": "sold",
+          "sale.quantity": {
+            "$gte": 3
+          }
+        }
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "saleId": 1,
+          "productId": 1,
+          "sale.quantity": 1,
+          "sale.unitPrice": 1
+        }
+      },
+      {
+        "$sort": {
+          "sale.quantity": -1,
+          "saleId": 1
+        }
+      },
+      {
+        "$limit": 5
+      }
+    ],
+    "output": [
+      {
+        "saleId": "E004",
+        "productId": "P01",
+        "sale": {
+          "quantity": 4,
+          "unitPrice": 2299
+        }
+      },
+      {
+        "saleId": "E005",
+        "productId": "P03",
+        "sale": {
+          "quantity": 4,
+          "unitPrice": 2099
+        }
+      },
+      {
+        "saleId": "E013",
+        "productId": "P03",
+        "sale": {
+          "quantity": 4,
+          "unitPrice": 1999
+        }
+      },
+      {
+        "saleId": "E041",
+        "productId": "P04",
+        "sale": {
+          "quantity": 4,
+          "unitPrice": 1799
+        }
+      },
+      {
+        "saleId": "E042",
+        "productId": "P05",
+        "sale": {
+          "quantity": 4,
+          "unitPrice": 3999
+        }
+      }
+    ]
+  },
+  {
+    "title": "Count sold and returned orders",
+    "pipeline": [
+      {
+        "$group": {
+          "_id": "$status",
+          "orders": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id": 1
+        }
+      }
+    ],
+    "output": [
+      {
+        "_id": "returned",
+        "orders": 24
+      },
+      {
+        "_id": "sold",
+        "orders": 72
+      }
+    ]
+  },
+  {
+    "title": "Product category revenue and units",
+    "pipeline": [
+      {
+        "$match": {
+          "status": "sold"
+        }
+      },
+      {
+        "$lookup": {
+          "from": "products",
+          "localField": "productId",
+          "foreignField": "_id",
+          "as": "product"
+        }
+      },
+      {
+        "$unwind": "$product"
+      },
+      {
+        "$group": {
+          "_id": "$product.category",
+          "orders": {
+            "$sum": 1
+          },
+          "units": {
+            "$sum": "$sale.quantity"
+          },
+          "revenue": {
+            "$sum": {
+              "$multiply": [
+                "$sale.quantity",
+                "$sale.unitPrice"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$sort": {
+          "revenue": -1,
+          "_id": 1
+        }
+      }
+    ],
+    "output": [
+      {
+        "_id": "Audio",
+        "orders": 25,
+        "units": 57,
+        "revenue": 195543
+      },
+      {
+        "_id": "Peripherals",
+        "orders": 17,
+        "units": 52,
+        "revenue": 107448
+      },
+      {
+        "_id": "Accessories",
+        "orders": 30,
+        "units": 72,
+        "revenue": 103728
+      }
+    ]
+  },
+  {
+    "title": "Channel comparison",
+    "pipeline": [
+      {
+        "$match": {
+          "status": "sold"
+        }
+      },
+      {
+        "$group": {
+          "_id": "$channel",
+          "orders": {
+            "$sum": 1
+          },
+          "revenue": {
+            "$sum": {
+              "$multiply": [
+                "$sale.quantity",
+                "$sale.unitPrice"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$project": {
+          "orders": 1,
+          "revenue": 1,
+          "avgValue": {
+            "$round": [
+              {
+                "$divide": [
+                  "$revenue",
+                  "$orders"
+                ]
+              },
+              2
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "revenue": -1,
+          "_id": 1
+        }
+      }
+    ],
+    "output": [
+      {
+        "_id": "Online",
+        "orders": 40,
+        "revenue": 211604,
+        "avgValue": 5290.1
+      },
+      {
+        "_id": "Store",
+        "orders": 32,
+        "revenue": 195115,
+        "avgValue": 6097.34
+      }
+    ]
+  },
+  {
+    "title": "Check for broken product references",
+    "pipeline": [
+      {
+        "$lookup": {
+          "from": "products",
+          "localField": "productId",
+          "foreignField": "_id",
+          "as": "product"
+        }
+      },
+      {
+        "$match": {
+          "product": {
+            "$size": 0
+          }
+        }
+      },
+      {
+        "$count": "orphanCount"
+      }
+    ],
+    "output": []
+  }
+]

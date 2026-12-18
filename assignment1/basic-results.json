@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "saleId": "E004",
+      "productId": "P01",
+      "sale": {
+        "quantity": 4,
+        "unitPrice": 2299
+      }
+    },
+    {
+      "saleId": "E005",
+      "productId": "P03",
+      "sale": {
+        "quantity": 4,
+        "unitPrice": 2099
+      }
+    },
+    {
+      "saleId": "E013",
+      "productId": "P03",
+      "sale": {
+        "quantity": 4,
+        "unitPrice": 1999
+      }
+    },
+    {
+      "saleId": "E041",
+      "productId": "P04",
+      "sale": {
+        "quantity": 4,
+        "unitPrice": 1799
+      }
+    },
+    {
+      "saleId": "E042",
+      "productId": "P05",
+      "sale": {
+        "quantity": 4,
+        "unitPrice": 3999
+      }
+    }
+  ],
+  72
+]

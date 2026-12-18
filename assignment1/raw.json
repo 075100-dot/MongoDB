@@ -1,0 +1,1113 @@
+[
+  {
+    "saleId": "E001",
+    "date": "2026-11-13",
+    "productId": "P02",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1199
+    },
+    "channel": "Online",
+    "status": " SOLD "
+  },
+  {
+    "saleId": "E002",
+    "date": "2026-11-01",
+    "productId": "P02",
+    "sale": {
+      "quantity": "4",
+      "unitPrice": 1099
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E003",
+    "date": "2026-11-11",
+    "productId": "P05",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 3899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E004",
+    "date": "2026-11-05",
+    "productId": "P01",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 2299
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E005",
+    "date": "2026-11-14",
+    "productId": "P03",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 2099
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E006",
+    "date": "2026-11-05",
+    "productId": "P02",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 999
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E007",
+    "date": "2026-11-10",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1199
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E008",
+    "date": "2026-11-12",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E009",
+    "date": "2026-11-12",
+    "productId": "P01",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2299
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E010",
+    "date": "2026-11-24",
+    "productId": "P05",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 3899
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E011",
+    "date": "2026-11-08",
+    "productId": "P05",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 3999
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E012",
+    "date": "2026-11-11",
+    "productId": "P02",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 999
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E013",
+    "date": "2026-11-29",
+    "productId": "P03",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E014",
+    "date": "2026-11-18",
+    "productId": "P03",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1999
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E015",
+    "date": "2026-11-21",
+    "productId": "P01",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 2299
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E016",
+    "date": "2026-11-07",
+    "productId": "P04",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1899
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E017",
+    "date": "2026-11-25",
+    "productId": "P03",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E018",
+    "date": "2026-11-13",
+    "productId": "P02",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1199
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E019",
+    "date": "2026-11-26",
+    "productId": "P01",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2299
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E020",
+    "date": "2026-11-29",
+    "productId": "P05",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 3799
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E021",
+    "date": "2026-11-27",
+    "productId": "P05",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 3799
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E022",
+    "date": "2026-11-10",
+    "productId": "P01",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 2299
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E023",
+    "date": "2026-11-12",
+    "productId": "P05",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 3799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E024",
+    "date": "2026-11-08",
+    "productId": "P04",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1799
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E025",
+    "date": "2026-11-26",
+    "productId": "P02",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1099
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E026",
+    "date": "2026-11-17",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1099
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E027",
+    "date": "2026-11-29",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 999
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E028",
+    "date": "2026-11-25",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1099
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E029",
+    "date": "2026-11-13",
+    "productId": "P03",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1999
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E030",
+    "date": "2026-11-26",
+    "productId": "P05",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 3799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E031",
+    "date": "2026-11-01",
+    "productId": "P04",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1799
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E032",
+    "date": "2026-11-10",
+    "productId": "P02",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1199
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E033",
+    "date": "2026-11-03",
+    "productId": "P03",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 2099
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E034",
+    "date": "2026-11-20",
+    "productId": "P03",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 2099
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E035",
+    "date": "2026-11-17",
+    "productId": "P03",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 2099
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E036",
+    "date": "2026-11-27",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E037",
+    "date": "2026-11-17",
+    "productId": "P03",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E038",
+    "date": "2026-11-08",
+    "productId": "P05",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 3899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E039",
+    "date": "2026-11-30",
+    "productId": "P01",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 2399
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E040",
+    "date": "2026-11-09",
+    "productId": "P01",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2299
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E041",
+    "date": "2026-11-11",
+    "productId": "P04",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E042",
+    "date": "2026-11-12",
+    "productId": "P05",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 3999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E043",
+    "date": "2026-11-06",
+    "productId": "P03",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E044",
+    "date": "2026-11-12",
+    "productId": "P04",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1699
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E045",
+    "date": "2026-11-22",
+    "productId": "P04",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E046",
+    "date": "2026-11-11",
+    "productId": "P05",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 3799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E047",
+    "date": "2026-11-08",
+    "productId": "P04",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1899
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E048",
+    "date": "2026-11-17",
+    "productId": "P02",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1099
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E049",
+    "date": "2026-11-07",
+    "productId": "P02",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 999
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E050",
+    "date": "2026-11-24",
+    "productId": "P05",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 3799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E051",
+    "date": "2026-11-26",
+    "productId": "P05",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 3899
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E052",
+    "date": "2026-11-04",
+    "productId": "P02",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 999
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E053",
+    "date": "2026-11-19",
+    "productId": "P03",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 2199
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E054",
+    "date": "2026-11-26",
+    "productId": "P02",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1199
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E055",
+    "date": "2026-11-02",
+    "productId": "P04",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E056",
+    "date": "2026-11-02",
+    "productId": "P04",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1699
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E057",
+    "date": "2026-11-25",
+    "productId": "P04",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E058",
+    "date": "2026-11-09",
+    "productId": "P02",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 999
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E059",
+    "date": "2026-11-20",
+    "productId": "P02",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E060",
+    "date": "2026-11-16",
+    "productId": "P05",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 3999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E061",
+    "date": "2026-11-23",
+    "productId": "P02",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 999
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E062",
+    "date": "2026-11-19",
+    "productId": "P02",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1199
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E063",
+    "date": "2026-11-13",
+    "productId": "P03",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2099
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E064",
+    "date": "2026-11-17",
+    "productId": "P04",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1799
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E065",
+    "date": "2026-11-16",
+    "productId": "P03",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E066",
+    "date": "2026-11-06",
+    "productId": "P03",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2099
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E067",
+    "date": "2026-11-11",
+    "productId": "P01",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 2299
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E068",
+    "date": "2026-11-28",
+    "productId": "P04",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1799
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E069",
+    "date": "2026-11-08",
+    "productId": "P05",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 3999
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E070",
+    "date": "2026-11-23",
+    "productId": "P02",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1099
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E071",
+    "date": "2026-11-03",
+    "productId": "P04",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E072",
+    "date": "2026-11-23",
+    "productId": "P05",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 3899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E073",
+    "date": "2026-11-16",
+    "productId": "P03",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1999
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E074",
+    "date": "2026-11-16",
+    "productId": "P03",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1999
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E075",
+    "date": "2026-11-08",
+    "productId": "P03",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1999
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E076",
+    "date": "2026-11-20",
+    "productId": "P04",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1699
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E077",
+    "date": "2026-11-12",
+    "productId": "P03",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 2099
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E078",
+    "date": "2026-11-27",
+    "productId": "P03",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2199
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E079",
+    "date": "2026-11-02",
+    "productId": "P05",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 3999
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E080",
+    "date": "2026-11-15",
+    "productId": "P02",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 1099
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E081",
+    "date": "2026-11-21",
+    "productId": "P03",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 2199
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E082",
+    "date": "2026-11-16",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1099
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E083",
+    "date": "2026-11-23",
+    "productId": "P03",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 2199
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E084",
+    "date": "2026-11-13",
+    "productId": "P01",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 2299
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E085",
+    "date": "2026-11-14",
+    "productId": "P05",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 3799
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E086",
+    "date": "2026-11-10",
+    "productId": "P03",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2199
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "E087",
+    "date": "2026-11-09",
+    "productId": "P05",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 3999
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E088",
+    "date": "2026-11-30",
+    "productId": "P01",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 2399
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E089",
+    "date": "2026-11-05",
+    "productId": "P03",
+    "sale": {
+      "quantity": 4,
+      "unitPrice": 1999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E090",
+    "date": "2026-11-19",
+    "productId": "P05",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 3899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E091",
+    "date": "2026-11-01",
+    "productId": "P05",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 3999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E092",
+    "date": "2026-11-09",
+    "productId": "P04",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E093",
+    "date": "2026-11-09",
+    "productId": "P05",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 3899
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E094",
+    "date": "2026-11-06",
+    "productId": "P04",
+    "sale": {
+      "quantity": 3,
+      "unitPrice": 1899
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "E095",
+    "date": "2026-11-13",
+    "productId": "P01",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2499
+    },
+    "channel": "Store",
+    "status": "returned"
+  },
+  {
+    "saleId": "E096",
+    "date": "2026-11-01",
+    "productId": "P03",
+    "sale": {
+      "quantity": 2,
+      "unitPrice": 2199
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "E007",
+    "date": "2026-11-10",
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 1199
+    },
+    "channel": "Online",
+    "status": "returned"
+  },
+  {
+    "saleId": "X01",
+    "date": null,
+    "productId": "P02",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 999
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "X02",
+    "date": "2026-11-31",
+    "productId": "P01",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 2299
+    },
+    "channel": "Online",
+    "status": "sold"
+  },
+  {
+    "saleId": "X03",
+    "date": "2026-11-24",
+    "productId": "unknown",
+    "sale": {
+      "quantity": 1,
+      "unitPrice": 3899
+    },
+    "channel": "Store",
+    "status": "sold"
+  },
+  {
+    "saleId": "X04",
+    "date": "2026-11-08",
+    "productId": "P05",
+    "sale": {
+      "quantity": -1,
+      "unitPrice": 2499
+    },
+    "channel": "Store",
+    "status": "sold"
+  }
+]

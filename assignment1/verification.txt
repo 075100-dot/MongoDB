@@ -1,0 +1,14 @@
+PASS - cleaning independently reproduced, no duplicate IDs, invalid dates or missing references
+{
+  "duplicate": 1,
+  "missing": 1,
+  "date": 1,
+  "range": 1,
+  "orphan": 1,
+  "category": 0,
+  "typeFixed": 1,
+  "statusFixed": 1,
+  "raw": 101,
+  "clean": 96
+}
+PASS - order count, category totals and channel revenue reconciled: 406719

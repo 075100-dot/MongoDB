@@ -1,0 +1,1482 @@
+[
+  {
+    "bookingId": "H001",
+    "stayDate": "2026-11-01",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": " STAYED ",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H002",
+    "stayDate": "2026-11-01",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": "3000"
+  },
+  {
+    "bookingId": "H003",
+    "stayDate": "2026-11-01",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H004",
+    "stayDate": "2026-11-01",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H005",
+    "stayDate": "2026-11-01",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H006",
+    "stayDate": "2026-11-01",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H007",
+    "stayDate": "2026-11-02",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H008",
+    "stayDate": "2026-11-02",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H009",
+    "stayDate": "2026-11-02",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H010",
+    "stayDate": "2026-11-02",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H011",
+    "stayDate": "2026-11-02",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H012",
+    "stayDate": "2026-11-02",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H013",
+    "stayDate": "2026-11-03",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H014",
+    "stayDate": "2026-11-03",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H015",
+    "stayDate": "2026-11-03",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H016",
+    "stayDate": "2026-11-03",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H017",
+    "stayDate": "2026-11-03",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H018",
+    "stayDate": "2026-11-03",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H019",
+    "stayDate": "2026-11-04",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H020",
+    "stayDate": "2026-11-04",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H021",
+    "stayDate": "2026-11-04",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H022",
+    "stayDate": "2026-11-04",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H023",
+    "stayDate": "2026-11-04",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H024",
+    "stayDate": "2026-11-04",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H025",
+    "stayDate": "2026-11-05",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H026",
+    "stayDate": "2026-11-05",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H027",
+    "stayDate": "2026-11-05",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H028",
+    "stayDate": "2026-11-05",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H029",
+    "stayDate": "2026-11-05",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H030",
+    "stayDate": "2026-11-05",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H031",
+    "stayDate": "2026-11-06",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H032",
+    "stayDate": "2026-11-06",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H033",
+    "stayDate": "2026-11-06",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H034",
+    "stayDate": "2026-11-06",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H035",
+    "stayDate": "2026-11-06",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H036",
+    "stayDate": "2026-11-06",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H037",
+    "stayDate": "2026-11-07",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H038",
+    "stayDate": "2026-11-07",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H039",
+    "stayDate": "2026-11-07",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H040",
+    "stayDate": "2026-11-07",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H041",
+    "stayDate": "2026-11-07",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H042",
+    "stayDate": "2026-11-07",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H043",
+    "stayDate": "2026-11-08",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H044",
+    "stayDate": "2026-11-08",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H045",
+    "stayDate": "2026-11-08",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H046",
+    "stayDate": "2026-11-08",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H047",
+    "stayDate": "2026-11-08",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H048",
+    "stayDate": "2026-11-08",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H049",
+    "stayDate": "2026-11-09",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H050",
+    "stayDate": "2026-11-09",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H051",
+    "stayDate": "2026-11-09",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H052",
+    "stayDate": "2026-11-09",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H053",
+    "stayDate": "2026-11-09",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H054",
+    "stayDate": "2026-11-09",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H055",
+    "stayDate": "2026-11-10",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H056",
+    "stayDate": "2026-11-10",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H057",
+    "stayDate": "2026-11-10",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H058",
+    "stayDate": "2026-11-10",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H059",
+    "stayDate": "2026-11-10",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H060",
+    "stayDate": "2026-11-10",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H061",
+    "stayDate": "2026-11-11",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H062",
+    "stayDate": "2026-11-11",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H063",
+    "stayDate": "2026-11-11",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H064",
+    "stayDate": "2026-11-11",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H065",
+    "stayDate": "2026-11-11",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H066",
+    "stayDate": "2026-11-11",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H067",
+    "stayDate": "2026-11-12",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H068",
+    "stayDate": "2026-11-12",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H069",
+    "stayDate": "2026-11-12",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H070",
+    "stayDate": "2026-11-12",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H071",
+    "stayDate": "2026-11-12",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H072",
+    "stayDate": "2026-11-12",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H073",
+    "stayDate": "2026-11-13",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H074",
+    "stayDate": "2026-11-13",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H075",
+    "stayDate": "2026-11-13",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H076",
+    "stayDate": "2026-11-13",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H077",
+    "stayDate": "2026-11-13",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H078",
+    "stayDate": "2026-11-13",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H079",
+    "stayDate": "2026-11-14",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H080",
+    "stayDate": "2026-11-14",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H081",
+    "stayDate": "2026-11-14",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H082",
+    "stayDate": "2026-11-14",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H083",
+    "stayDate": "2026-11-14",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H084",
+    "stayDate": "2026-11-14",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H085",
+    "stayDate": "2026-11-15",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H086",
+    "stayDate": "2026-11-15",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H087",
+    "stayDate": "2026-11-15",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H088",
+    "stayDate": "2026-11-15",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H089",
+    "stayDate": "2026-11-15",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H090",
+    "stayDate": "2026-11-15",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H091",
+    "stayDate": "2026-11-16",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H092",
+    "stayDate": "2026-11-16",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H093",
+    "stayDate": "2026-11-16",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H094",
+    "stayDate": "2026-11-16",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H095",
+    "stayDate": "2026-11-16",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H096",
+    "stayDate": "2026-11-16",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H097",
+    "stayDate": "2026-11-17",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H098",
+    "stayDate": "2026-11-17",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H099",
+    "stayDate": "2026-11-17",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H100",
+    "stayDate": "2026-11-17",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H101",
+    "stayDate": "2026-11-17",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H102",
+    "stayDate": "2026-11-17",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H103",
+    "stayDate": "2026-11-18",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H104",
+    "stayDate": "2026-11-18",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H105",
+    "stayDate": "2026-11-18",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H106",
+    "stayDate": "2026-11-18",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H107",
+    "stayDate": "2026-11-18",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H108",
+    "stayDate": "2026-11-18",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H109",
+    "stayDate": "2026-11-19",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H110",
+    "stayDate": "2026-11-19",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H111",
+    "stayDate": "2026-11-19",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H112",
+    "stayDate": "2026-11-19",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H113",
+    "stayDate": "2026-11-19",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H114",
+    "stayDate": "2026-11-19",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H115",
+    "stayDate": "2026-11-20",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H116",
+    "stayDate": "2026-11-20",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H117",
+    "stayDate": "2026-11-20",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H118",
+    "stayDate": "2026-11-20",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H119",
+    "stayDate": "2026-11-20",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H120",
+    "stayDate": "2026-11-20",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H121",
+    "stayDate": "2026-11-21",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H122",
+    "stayDate": "2026-11-21",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H123",
+    "stayDate": "2026-11-21",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H124",
+    "stayDate": "2026-11-21",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H125",
+    "stayDate": "2026-11-21",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H126",
+    "stayDate": "2026-11-21",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H127",
+    "stayDate": "2026-11-22",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H128",
+    "stayDate": "2026-11-22",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H129",
+    "stayDate": "2026-11-22",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H130",
+    "stayDate": "2026-11-22",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H131",
+    "stayDate": "2026-11-22",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H132",
+    "stayDate": "2026-11-22",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H133",
+    "stayDate": "2026-11-23",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H134",
+    "stayDate": "2026-11-23",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H135",
+    "stayDate": "2026-11-23",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H136",
+    "stayDate": "2026-11-23",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H137",
+    "stayDate": "2026-11-23",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H138",
+    "stayDate": "2026-11-23",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H139",
+    "stayDate": "2026-11-24",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H140",
+    "stayDate": "2026-11-24",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H141",
+    "stayDate": "2026-11-24",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H142",
+    "stayDate": "2026-11-24",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H143",
+    "stayDate": "2026-11-24",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H144",
+    "stayDate": "2026-11-24",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H145",
+    "stayDate": "2026-11-25",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H146",
+    "stayDate": "2026-11-25",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H147",
+    "stayDate": "2026-11-25",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H148",
+    "stayDate": "2026-11-25",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H149",
+    "stayDate": "2026-11-25",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H150",
+    "stayDate": "2026-11-25",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H151",
+    "stayDate": "2026-11-26",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H152",
+    "stayDate": "2026-11-26",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H153",
+    "stayDate": "2026-11-26",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H154",
+    "stayDate": "2026-11-26",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H155",
+    "stayDate": "2026-11-26",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H156",
+    "stayDate": "2026-11-26",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H157",
+    "stayDate": "2026-11-27",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H158",
+    "stayDate": "2026-11-27",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H159",
+    "stayDate": "2026-11-27",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H160",
+    "stayDate": "2026-11-27",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H161",
+    "stayDate": "2026-11-27",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H162",
+    "stayDate": "2026-11-27",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H163",
+    "stayDate": "2026-11-28",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H164",
+    "stayDate": "2026-11-28",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H165",
+    "stayDate": "2026-11-28",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H166",
+    "stayDate": "2026-11-28",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H167",
+    "stayDate": "2026-11-28",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H168",
+    "stayDate": "2026-11-28",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H169",
+    "stayDate": "2026-11-29",
+    "roomType": "S",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H170",
+    "stayDate": "2026-11-29",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H171",
+    "stayDate": "2026-11-29",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "cancelled",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H172",
+    "stayDate": "2026-11-29",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H173",
+    "stayDate": "2026-11-29",
+    "roomType": "U",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H174",
+    "stayDate": "2026-11-29",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H175",
+    "stayDate": "2026-11-30",
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H176",
+    "stayDate": "2026-11-30",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "H177",
+    "stayDate": "2026-11-30",
+    "roomType": "D",
+    "channel": "OTA",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H178",
+    "stayDate": "2026-11-30",
+    "roomType": "D",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "H179",
+    "stayDate": "2026-11-30",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H180",
+    "stayDate": "2026-11-30",
+    "roomType": "U",
+    "channel": "OTA",
+    "status": "cancelled",
+    "nightlyRate": 7200
+  },
+  {
+    "bookingId": "H007",
+    "stayDate": "2026-11-02",
+    "roomType": "S",
+    "channel": "Direct",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "X01",
+    "stayDate": null,
+    "roomType": "S",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 3000
+  },
+  {
+    "bookingId": "X02",
+    "stayDate": "2026-11-31",
+    "roomType": "D",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "X03",
+    "stayDate": "2026-11-02",
+    "roomType": "unknown",
+    "channel": "Agent",
+    "status": "stayed",
+    "nightlyRate": 4700
+  },
+  {
+    "bookingId": "X04",
+    "stayDate": "2026-11-02",
+    "roomType": "U",
+    "channel": "Agent",
+    "status": "cancelled",
+    "nightlyRate": -10
+  }
+]

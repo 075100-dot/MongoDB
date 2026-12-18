@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "S",
+    "label": "Standard",
+    "rooms": 4,
+    "nightlyRate": 3000
+  },
+  {
+    "_id": "D",
+    "label": "Deluxe",
+    "rooms": 3,
+    "nightlyRate": 4700
+  },
+  {
+    "_id": "U",
+    "label": "Suite",
+    "rooms": 2,
+    "nightlyRate": 7200
+  }
+]

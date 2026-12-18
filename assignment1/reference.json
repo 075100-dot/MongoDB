@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "P01",
+    "name": "Bluetooth speaker",
+    "category": "Audio",
+    "listPrice": 2499
+  },
+  {
+    "_id": "P02",
+    "name": "USB-C charger",
+    "category": "Accessories",
+    "listPrice": 1199
+  },
+  {
+    "_id": "P03",
+    "name": "Wireless keyboard",
+    "category": "Peripherals",
+    "listPrice": 2199
+  },
+  {
+    "_id": "P04",
+    "name": "USB-C hub",
+    "category": "Accessories",
+    "listPrice": 1899
+  },
+  {
+    "_id": "P05",
+    "name": "Over-ear headphones",
+    "category": "Audio",
+    "listPrice": 3999
+  }
+]

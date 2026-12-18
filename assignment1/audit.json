@@ -1,0 +1,12 @@
+{
+  "raw": 101,
+  "clean": 96,
+  "duplicate": 1,
+  "missing": 1,
+  "date": 1,
+  "range": 1,
+  "orphan": 1,
+  "category": 0,
+  "typeFixed": 1,
+  "statusFixed": 1
+}

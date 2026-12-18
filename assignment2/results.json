@@ -1,0 +1,343 @@
+[
+  {
+    "title": "Reconcile November booking outcomes",
+    "pipeline": [
+      {
+        "$match": {
+          "stayDate": {
+            "$gte": "2026-11-01",
+            "$lte": "2026-11-30"
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$status",
+          "bookings": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id": 1
+        }
+      }
+    ],
+    "output": [
+      {
+        "_id": "cancelled",
+        "bookings": 41
+      },
+      {
+        "_id": "stayed",
+        "bookings": 139
+      }
+    ]
+  },
+  {
+    "title": "Compare cancellation rate by booking channel",
+    "pipeline": [
+      {
+        "$match": {
+          "stayDate": {
+            "$gte": "2026-11-01",
+            "$lte": "2026-11-30"
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$channel",
+          "bookings": {
+            "$sum": 1
+          },
+          "cancelled": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$status",
+                    "cancelled"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$match": {
+          "bookings": {
+            "$gte": 30
+          }
+        }
+      },
+      {
+        "$set": {
+          "rate": {
+            "$round": [
+              {
+                "$multiply": [
+                  100,
+                  {
+                    "$divide": [
+                      "$cancelled",
+                      "$bookings"
+                    ]
+                  }
+                ]
+              },
+              2
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "rate": -1,
+          "_id": 1
+        }
+      }
+    ],
+    "output": [
+      {
+        "_id": "OTA",
+        "bookings": 51,
+        "cancelled": 15,
+        "rate": 29.41
+      },
+      {
+        "_id": "Agent",
+        "bookings": 59,
+        "cancelled": 12,
+        "rate": 20.34
+      },
+      {
+        "_id": "Direct",
+        "bookings": 70,
+        "cancelled": 14,
+        "rate": 20
+      }
+    ]
+  },
+  {
+    "title": "Room-night occupancy and realized revenue by room type",
+    "pipeline": [
+      {
+        "$match": {
+          "stayDate": {
+            "$gte": "2026-11-01",
+            "$lte": "2026-11-30"
+          }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$roomType",
+          "bookings": {
+            "$sum": 1
+          },
+          "stayed": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$status",
+                    "stayed"
+                  ]
+                },
+                1,
+                0
+              ]
+            }
+          },
+          "revenue": {
+            "$sum": {
+              "$cond": [
+                {
+                  "$eq": [
+                    "$status",
+                    "stayed"
+                  ]
+                },
+                "$nightlyRate",
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$lookup": {
+          "from": "room_types",
+          "localField": "_id",
+          "foreignField": "_id",
+          "as": "room"
+        }
+      },
+      {
+        "$unwind": "$room"
+      },
+      {
+        "$project": {
+          "_id": 0,
+          "room": "$room.label",
+          "bookings": 1,
+          "stayed": 1,
+          "revenue": 1,
+          "available": {
+            "$multiply": [
+              "$room.rooms",
+              30
+            ]
+          },
+          "occupancy": {
+            "$round": [
+              {
+                "$multiply": [
+                  100,
+                  {
+                    "$divide": [
+                      "$stayed",
+                      {
+                        "$multiply": [
+                          "$room.rooms",
+                          30
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              2
+            ]
+          }
+        }
+      },
+      {
+        "$sort": {
+          "occupancy": -1,
+          "room": 1
+        }
+      }
+    ],
+    "output": [
+      {
+        "bookings": 60,
+        "stayed": 46,
+        "revenue": 331200,
+        "room": "Suite",
+        "available": 60,
+        "occupancy": 76.67
+      },
+      {
+        "bookings": 60,
+        "stayed": 48,
+        "revenue": 225600,
+        "room": "Deluxe",
+        "available": 90,
+        "occupancy": 53.33
+      },
+      {
+        "bookings": 60,
+        "stayed": 45,
+        "revenue": 135000,
+        "room": "Standard",
+        "available": 120,
+        "occupancy": 37.5
+      }
+    ]
+  },
+  {
+    "title": "Check that nightly occupancy never exceeds rooms",
+    "pipeline": [
+      {
+        "$match": {
+          "status": "stayed"
+        }
+      },
+      {
+        "$group": {
+          "_id": {
+            "type": "$roomType",
+            "date": "$stayDate"
+          },
+          "used": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$lookup": {
+          "from": "room_types",
+          "localField": "_id.type",
+          "foreignField": "_id",
+          "as": "room"
+        }
+      },
+      {
+        "$unwind": "$room"
+      },
+      {
+        "$match": {
+          "$expr": {
+            "$gt": [
+              "$used",
+              "$room.rooms"
+            ]
+          }
+        }
+      },
+      {
+        "$count": "violations"
+      }
+    ],
+    "output": []
+  },
+  {
+    "title": "Check revenue totals across booking channels",
+    "pipeline": [
+      {
+        "$match": {
+          "status": "stayed"
+        }
+      },
+      {
+        "$group": {
+          "_id": "$channel",
+          "stayed": {
+            "$sum": 1
+          },
+          "revenue": {
+            "$sum": "$nightlyRate"
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id": 1
+        }
+      }
+    ],
+    "output": [
+      {
+        "_id": "Agent",
+        "stayed": 47,
+        "revenue": 237000
+      },
+      {
+        "_id": "Direct",
+        "stayed": 56,
+        "revenue": 273300
+      },
+      {
+        "_id": "OTA",
+        "stayed": 36,
+        "revenue": 181500
+      }
+    ]
+  }
+]

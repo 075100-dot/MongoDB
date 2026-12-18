@@ -1,0 +1,14 @@
+PASS - cleaning independently reproduced, no duplicate IDs, invalid dates or missing references
+{
+  "duplicate": 1,
+  "missing": 1,
+  "date": 1,
+  "range": 1,
+  "orphan": 1,
+  "category": 0,
+  "typeFixed": 1,
+  "statusFixed": 1,
+  "raw": 185,
+  "clean": 180
+}
+PASS - booking outcomes, cancellation rates, room inventory and revenue reconciled: 691800
